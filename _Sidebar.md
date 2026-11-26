@@ -4,6 +4,7 @@
 - [Getting Started](https://github.com/Arman2122/AirpodsBridge/wiki/Getting-Started)
 - [Compatibility](https://github.com/Arman2122/AirpodsBridge/wiki/Compatibility)
 - [Control Engine](https://github.com/Arman2122/AirpodsBridge/wiki/Control-Engine)
+- [CLI and Automation](https://github.com/Arman2122/AirpodsBridge/wiki/CLI-and-Automation)
 - [Troubleshooting](https://github.com/Arman2122/AirpodsBridge/wiki/Troubleshooting)
 - [Contributing](https://github.com/Arman2122/AirpodsBridge/wiki/Contributing)
 
